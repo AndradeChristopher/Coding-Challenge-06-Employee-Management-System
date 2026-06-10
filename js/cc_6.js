@@ -16,6 +16,11 @@ class Manager extends Employee {
         super(name, department);
         this.teamSize = teamSize;
     }
+    
+    describe() {
+        return `Manager: ${this.name} leads the ${this.department} department and manages a team of ${this.teamSize} employees.`;
+    }
+}    
 
 //Company
 class Company {
