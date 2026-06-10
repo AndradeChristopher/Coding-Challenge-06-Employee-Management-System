@@ -16,3 +16,40 @@ class Manager extends Employee {
         super(name, department);
         this.teamSize = teamSize;
     }
+
+//Company
+class Company {
+    constructor() {
+        this.employees = [];
+    }
+
+    addEmployee(employee) {
+        this.employees.push(employee);
+    }
+
+    listEmployees() {
+        console.log("--- Employee List ---");
+
+        this.employees.forEach(employee => {
+            console.log(employee.describe());
+        });
+    }
+}
+
+//EmployeeObjects
+const employee1 = new Employee("John Smith", "Sales");
+const employee2 = new Employee("Layton Luke", "Marketing");
+
+//ManagerObjects
+const manager1 = new Manager("Lain Oran", "Information Technology", 8);
+
+//CreateCompany
+const company = new Company();
+
+//Adding
+company.addEmployee(employee1);
+company.addEmployee(employee2);
+company.addEmployee(manager1);
+
+//Each info
+company.listEmployees();
